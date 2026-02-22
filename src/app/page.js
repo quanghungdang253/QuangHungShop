@@ -1,11 +1,11 @@
 import Image from "next/image";
-import pageHome from "./home/page";
+import PageHome from "./home/page";
 
 export default function Home() {
 
   return (
        <div> 
-          <pageHome />      
+           <PageHome />
        </div>
   );
 }
